@@ -1,0 +1,19 @@
+display_name: "OCR识别技术服务招投标商机雷达"
+display_name_en: "OCR Recognition Technology Service Tender Opportunity Radar"
+short_description: "发现OCR识别技术服务招投标线索，核验识别口径与验收要求"
+description: "查询各级机关事业单位、国有企业、银行保险证券机构、医院、高校、交通物流、能源电力、电信运营商与互联网平台企业采购OCR识别技术与服务的招标、中标及采购意向公告，覆盖通用与多语种文字识别、票据发票与卡证证照识别、表单单据与表格识别、版面分析与文档结构化、信息抽取与字段提取、手写与印章识别、扫描件与图片文字提取、PDF与OFD解析、识别能力平台与API/SDK接入、识别模型定制训练与效果优化、样本标注、准确率评测、系统集成与运营运维；识别对象与票种证种、字符集与语种、准确率与字段级口径、调用量与并发、部署形态、实施周期与验收标准以公告及采购文件原文为准，不预设配置。默认全国近30个自然日第1页，分析默认近6个月有限样本。区分识别平台与能力接入、识别模型定制与技术服务、识别运营与运维三类；档案OCR软件与档案数字化加工、扫描仪与高拍仪等硬件、财务共享与报销系统、知识库检索问答、通用视觉识别算法、内容审核不自动纳入。不评价识别准确率优劣与厂商排名，不索取真实证件票据与个人信息。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $ocr-recognition-technology-service-tender-opportunity-radar 查找OCR识别技术服务招投标商机，并依据公告核验识别对象与票种证种、字符集与语种、准确率与字段级口径、调用量与并发、部署形态、实施周期及验收标准。"
+examples_zh:
+  - "查全国近30天OCR识别技术服务采购公告，先看第1页。"
+  - "核验这份招标是否明确写出识别对象与票种证种、字符集与语种、准确率与字段级口径、调用量与并发、部署形态、实施周期及验收标准。"
+  - "分析近6个月OCR识别技术服务招投标公告的地区分布，区分识别平台与能力接入、模型定制与技术服务、运营与运维，说明样本范围与限制。"
+examples_en:
+  - "Find OCR recognition technology and service procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states document types, character sets and languages, accuracy and field-level definitions, volume and concurrency, deployment form, timelines and acceptance criteria."
+  - "Analyze the regional distribution of OCR recognition tenders over the last six months, separating platform build, model customisation services, and operations, and state the sample limits."
+interface:
+  display_name: "OCR识别技术服务招投标商机雷达"
+  short_description: "发现OCR识别技术服务招投标线索，核验识别口径与验收要求"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $ocr-recognition-technology-service-tender-opportunity-radar 查找并核验OCR识别技术服务招投标商机。"
